@@ -21,7 +21,7 @@ I presented a research poster at [Tu+11](https://turkicworkshop.github.io/tu11/)
 | [ClearGBM](https://github.com/wagner-austin/API/tree/main/libs/cleargbm) | Gradient boosting implemented in NumPy, then ported to Rust with PyO3 bindings. |
 | [Cluster tooling](https://github.com/wagner-austin/API/tree/main/tools/hpc3) | Slurm job validation, GPU budgeting, and experiment artifact tracking. |
 | [API repository](https://github.com/wagner-austin/API) | Python services, shared libraries, and tools for research and automation. |
-| [Dashboards](https://github.com/wagner-austin/Dashboards) | Public data interfaces and research visualizations. |
+| [corvis-site](https://github.com/wagner-austin/corvis-site) | Public data interfaces and research visualizations. |
 
 ## Background
 
